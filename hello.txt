@@ -1,0 +1,11 @@
+안녕하세요 1팀git add .
+git commit -m "자기소개 파일 추가"
+
+git add .
+git commit -m "자기소개 파일 추가"
+
+git add .
+git push -u origin main
+
+git status
+
